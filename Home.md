@@ -10,7 +10,7 @@ This tutorial is divided in several sections.
 
 [Block 2. Creating and managing projects.](./2.-Creating-and-managing-projects)
 
-[Block 3. Creating user accounts, and managing them.](./3.-Creating-user-accounts,-and-managing-them.)
+[Block 3. Creating and managing user accounts.](./3.-Creating-and-managing-user-accounts)
 
 [Block 4. Managing user stories.](./4.-Managing-user-stories)
 

@@ -21,4 +21,4 @@ Block 6. Managing tasks.
 Block 7. Issue tracking.
 
 ## License
-The content of this tutorial is available under MIT License.
+The content of this tutorial is available under [MIT License](https://github.com/inverted-anti-gravity-cheese-jr/skroom/blob/master/LICENSE).

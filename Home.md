@@ -14,9 +14,9 @@ This tutorial is divided in several sections.
 
 [Block 4. Managing user stories.](./4.-Managing-user-stories)
 
-Block 5. Managing sprints.
+[Block 5. Managing sprints.](./5.-Managing-sprints)
 
-Block 6. Managing tasks.
+[Block 6. Managing tasks.](./6.-Managing-tasks)
 
 [Block 7. Issue tracking.](./7.-Issue-tracking)
 
